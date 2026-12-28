@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a 14yo full stack dev specializeing in<br>- Web development<br>- Mobile Native Development<br>- Python
+I am a 15yo full stack dev specializeing in<br>- Web development<br>- Mobile Native Development<br>- Python
 
 
 ## 🌐 Socials:
